@@ -1,6 +1,6 @@
 # Day 1:
 
-- Created Project structure
+- Created Project structure using `CMake`
    - `Engine` directory contains code for the `Sidasht3D` engine only
    - `Game` directory contians code for the game code (the game to be decided at later days)
 - Added [Tracy Profiler](https://github.com/wolfpld/tracy)
